@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Far Side Lost &amp; Found — Spot the Difference</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header id="hud">
+  <div id="brand">
+    <h1>The Far Side Lost &amp; Found</h1>
+    <p id="chapter-label">Chapter 1 · Reception Desk</p>
+  </div>
+  <div id="stats" aria-live="polite">
+    <span id="found-count">Found 0 / 12</span>
+    <span id="remaining-count">12 remain</span>
+    <span id="oxygen">O₂ 3:00 <i id="oxygen-bar"><b id="oxygen-fill"></b></i> +6/−4s</span>
+    <span id="combo">Combo ×0</span>
+    <span id="score">Score 0</span>
+  </div>
+  <nav id="controls">
+    <button id="hint-btn" type="button">Hint (3)</button>
+    <button id="pause-btn" type="button">Pause</button>
+    <button id="sound-btn" type="button">Sound on</button>
+    <button id="restart-btn" type="button">Restart</button>
+  </nav>
+</header>
+<main id="stage">
+  <section class="panel" aria-label="Left picture">
+    <svg id="scene-left" viewBox="0 0 640 560" role="img" aria-label="Original lost property room"></svg>
+  </section>
+  <section class="panel" aria-label="Right picture">
+    <svg id="scene-right" viewBox="0 0 640 560" role="img" aria-label="Changed lost property room"></svg>
+  </section>
+  <div id="veil" hidden>
+    <h2 id="veil-title">Paused</h2>
+    <p id="veil-text">The pictures are hidden while the shift is paused.</p>
+    <button id="veil-btn" type="button">Resume</button>
+  </div>
+</main>
+<footer id="footer">
+  <span>Click either picture where something changed. A find adds +6s oxygen; a miss costs −4s.</span>
+  <span id="message" aria-live="polite">Twelve lost things were moved. Find them before oxygen runs out.</span>
+  <span>Keys: H hint · P pause · R restart · arrows + Enter</span>
+</footer>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
